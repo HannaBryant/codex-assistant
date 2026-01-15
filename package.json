@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2",
+    "prompt-sync": "^4.2.0"
+  },
+  "name": "codex-assistant",
+  "version": "1.0.0",
+  "description": "An example of an AI chatbot assistant for Codex Academy using node.js",
+  "main": "script.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HannaBryant/codex-assistant.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HannaBryant/codex-assistant/issues"
+  },
+  "homepage": "https://github.com/HannaBryant/codex-assistant#readme"
+}
