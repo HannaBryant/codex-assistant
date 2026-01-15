@@ -49,6 +49,11 @@ while (info != "exit") {
 
     info = input("Ask me any question about Codex Academy! (type 'exit' to quit): ");
 
+    if (info.toLowerCase() === "exit") {
+        console.log("Goodbye! Thanks for using Codex Academy Assistant.");
+        break;
+    }
+
     const msg = {
         role: "user",
         content: info
